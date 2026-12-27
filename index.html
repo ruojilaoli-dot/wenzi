@@ -6,20 +6,20 @@
   <title>問。字｜每日一字・溫柔鏡照</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #FFF9F2;
-      --paper-card: #FFFDFA;
-      --ink: #4A3F35;
-      --ink-soft: #7E6E61;
-      --peach: #F2B5A7;
-      --peach-deep: #D97E6A;
-      --amber: #E8C58E;
-      --sage: #A8C1B2;
-      --badge-red: #D46A5E;
-      --line-soft: #EBDCCF;
-      --shadow-soft: 0 14px 36px rgba(126, 94, 68, 0.08);
+      --bg-matcha: #D7E2C3;
+      --paper-card: #FFFFFF;
+      --ink: #2B2B2B;
+      --ink-soft: #5A5F62;
+      --mint: #4BC0B5;
+      --mint-deep: #249F94;
+      --coral: #E86A3B;
+      --coral-soft: #FFF0EA;
+      --butter: #FCF5DF;
+      --ice: #F0F6F9;
+      --border-dark: #2F3337;
     }
 
     * {
@@ -30,17 +30,17 @@
     body {
       margin: 0;
       min-height: 100vh;
-      background-color: var(--bg-cream);
+      background-color: var(--bg-matcha);
       background-image:
-        radial-gradient(rgba(232, 197, 142, 0.16) 1px, transparent 1px),
-        radial-gradient(rgba(242, 181, 167, 0.14) 1px, transparent 1px);
-      background-size: 26px 26px;
-      background-position: 0 0, 13px 13px;
+        radial-gradient(rgba(255, 255, 255, 0.35) 2px, transparent 2px),
+        radial-gradient(rgba(155, 175, 128, 0.25) 2px, transparent 2px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
       color: var(--ink);
-      font-family: "Zen Maru Gothic", "Noto Serif TC", sans-serif;
+      font-family: "M PLUS Rounded 1c", "Zen Maru Gothic", sans-serif;
       display: flex;
       justify-content: center;
-      padding: 24px 16px 48px;
+      padding: 22px 14px 48px;
     }
 
     .app {
@@ -51,189 +51,210 @@
 
     .header {
       text-align: center;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .logo-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #FFF3E6;
-      border: 1.5px dashed var(--peach);
+      background: #FFFFFF;
+      border: 2.5px solid var(--border-dark);
       border-radius: 999px;
       padding: 6px 18px;
       font-size: 13px;
-      color: var(--ink-soft);
-      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.06em;
+      box-shadow: 0 3px 0 rgba(47, 51, 55, 0.14);
       margin-bottom: 10px;
     }
 
     .logo-dot {
-      width: 8px;
-      height: 8px;
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
-      background: var(--badge-red);
+      background: var(--coral);
       display: inline-block;
     }
 
     h1 {
-      font-family: "Noto Serif TC", serif;
-      font-size: 32px;
-      font-weight: 700;
-      margin: 4px 0 6px;
-      letter-spacing: 0.18em;
+      font-family: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
+      font-size: 34px;
+      font-weight: 900;
+      margin: 2px 0 4px;
+      letter-spacing: 0.16em;
       color: var(--ink);
     }
 
     .subtitle {
-      font-size: 13px;
-      color: var(--ink-soft);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #46503D;
       margin: 0;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.04em;
     }
 
     .card {
       background: var(--paper-card);
       border-radius: 28px;
-      padding: 26px 22px;
-      box-shadow: var(--shadow-soft);
-      border: 2px solid var(--line-soft);
+      padding: 16px;
+      box-shadow: 0 10px 26px rgba(58, 70, 48, 0.14);
+      border: 2.5px solid var(--border-dark);
       position: relative;
-      overflow: hidden;
     }
 
     .card-inner-frame {
-      border: 1.5px dashed #E6D2C2;
+      border: 3px dashed var(--mint);
       border-radius: 20px;
-      padding: 20px 18px;
+      padding: 20px 16px;
       position: relative;
+      background: #FFFFFF;
     }
 
     .field-label {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 13px;
-      color: var(--ink-soft);
+      font-size: 14px;
+      color: var(--ink);
       margin-bottom: 8px;
-      font-weight: 500;
+      font-weight: 700;
     }
 
     .field-label .opt {
       font-size: 11px;
-      background: #F6EDE4;
-      color: var(--ink-soft);
-      padding: 2px 8px;
+      font-weight: 700;
+      background: var(--ice);
+      color: var(--mint-deep);
+      padding: 3px 10px;
       border-radius: 999px;
+      border: 1.5px solid #CBE5E2;
     }
 
     input[type="text"] {
       width: 100%;
-      border: 1.5px solid var(--line-soft);
-      background: #FFFBF6;
+      border: 2.5px solid var(--border-dark);
+      background: #FFFFFF;
       border-radius: 16px;
       padding: 13px 14px;
       font-size: 15px;
+      font-weight: 500;
       color: var(--ink);
       font-family: inherit;
       outline: none;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
 
+    input[type="text"]::placeholder {
+      color: #8C9296;
+      font-weight: 400;
+    }
+
     input[type="text"]:focus {
-      border-color: var(--peach-deep);
-      box-shadow: 0 0 0 3px rgba(242, 181, 167, 0.25);
+      border-color: var(--mint-deep);
+      box-shadow: 0 0 0 4px rgba(75, 192, 181, 0.22);
     }
 
     .char-box-wrap {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       margin-top: 6px;
     }
 
     #charInput {
-      width: 84px;
-      height: 84px;
+      width: 86px;
+      height: 86px;
       text-align: center;
-      font-family: "Noto Serif TC", serif;
-      font-size: 38px;
-      font-weight: 700;
+      font-family: "Zen Maru Gothic", "M PLUS Rounded 1c", sans-serif;
+      font-size: 40px;
+      font-weight: 900;
       border-radius: 22px;
-      border: 2px dashed var(--peach);
-      background: #FFF7EE;
+      border: 3px solid var(--border-dark);
+      background: var(--butter);
+      color: var(--ink);
       padding: 0;
       flex-shrink: 0;
+      box-shadow: 0 4px 0 rgba(47, 51, 55, 0.14);
     }
 
     .char-hint {
-      font-size: 12.5px;
+      font-size: 13px;
+      font-weight: 500;
       color: var(--ink-soft);
-      line-height: 1.6;
+      line-height: 1.65;
+      background: var(--ice);
+      padding: 10px 12px;
+      border-radius: 14px;
+      flex: 1;
     }
 
     .chips {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 14px;
+      margin-top: 16px;
     }
 
     .chip {
-      border: 1px solid #EBD9CA;
-      background: #FFF7F0;
-      color: var(--ink-soft);
+      border: 2px solid var(--border-dark);
+      background: #FFFFFF;
+      color: var(--ink);
       border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 13px;
+      padding: 5px 14px;
+      font-size: 14px;
+      font-weight: 700;
       cursor: pointer;
-      transition: all 0.15s ease;
-      font-family: "Noto Serif TC", serif;
+      transition: all 0.12s ease;
+      font-family: "Zen Maru Gothic", sans-serif;
+      box-shadow: 0 2px 0 rgba(47, 51, 55, 0.12);
     }
 
-    .chip:hover {
-      background: #FDECE4;
-      border-color: var(--peach);
-      color: var(--ink);
+    .chip:hover, .chip:active {
+      background: var(--butter);
+      transform: translateY(-1px);
     }
 
     .btn-primary {
       width: 100%;
       margin-top: 22px;
       padding: 14px 20px;
-      border: none;
+      border: 2.5px solid var(--border-dark);
       border-radius: 999px;
-      background: linear-gradient(135deg, #E28572 0%, #D46A5E 100%);
-      color: #FFFDFB;
+      background: var(--coral);
+      color: #FFFFFF;
       font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
+      font-weight: 800;
+      letter-spacing: 0.1em;
       cursor: pointer;
-      box-shadow: 0 8px 18px rgba(212, 106, 94, 0.28);
-      transition: transform 0.12s, box-shadow 0.15s;
+      box-shadow: 0 4px 0 var(--border-dark);
+      transition: transform 0.1s, box-shadow 0.1s;
       font-family: inherit;
     }
 
     .btn-primary:active {
-      transform: translateY(1px) scale(0.99);
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 var(--border-dark);
     }
 
     .btn-secondary {
       width: 100%;
       padding: 12px 16px;
       border-radius: 999px;
-      border: 1.5px solid #E6D2C2;
-      background: #FFFBF6;
+      border: 2.5px solid var(--border-dark);
+      background: #FFFFFF;
       color: var(--ink);
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 700;
       cursor: pointer;
       font-family: inherit;
-      transition: background 0.15s;
+      box-shadow: 0 3px 0 rgba(47, 51, 55, 0.12);
+      transition: background 0.15s, transform 0.1s;
     }
 
-    .btn-secondary:hover {
-      background: #F7EDE2;
+    .btn-secondary:active {
+      transform: translateY(2px);
     }
 
     .hidden {
@@ -244,7 +265,7 @@
     .overlay {
       position: fixed;
       inset: 0;
-      background: rgba(255, 249, 242, 0.92);
+      background: rgba(215, 226, 195, 0.92);
       backdrop-filter: blur(4px);
       display: flex;
       flex-direction: column;
@@ -255,30 +276,32 @@
     }
 
     .stamp-anim {
-      width: 96px;
-      height: 96px;
-      border-radius: 26px;
-      background: var(--badge-red);
-      color: #FFFDFB;
+      width: 104px;
+      height: 104px;
+      border-radius: 28px;
+      background: var(--coral);
+      color: #FFFFFF;
+      border: 3px solid var(--border-dark);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: "Noto Serif TC", serif;
-      font-size: 46px;
-      font-weight: 700;
-      box-shadow: 0 12px 28px rgba(212, 106, 94, 0.3);
+      font-family: "Zen Maru Gothic", sans-serif;
+      font-size: 48px;
+      font-weight: 900;
+      box-shadow: 0 8px 0 var(--border-dark);
       animation: stampPop 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     .overlay-text {
-      margin-top: 16px;
-      font-size: 14px;
-      color: var(--ink-soft);
-      letter-spacing: 0.12em;
+      margin-top: 18px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.1em;
     }
 
     @keyframes stampPop {
-      0% { transform: scale(1.6) rotate(-8deg); opacity: 0; }
+      0% { transform: scale(1.5) rotate(-8deg); opacity: 0; }
       55% { transform: scale(0.95) rotate(2deg); opacity: 1; }
       100% { transform: scale(1) rotate(0deg); opacity: 1; }
     }
@@ -291,21 +314,34 @@
     /* 結果頁 */
     .result-meta {
       text-align: center;
-      font-size: 12px;
-      color: var(--ink-soft);
-      letter-spacing: 0.12em;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--mint-deep);
+      letter-spacing: 0.1em;
       margin-bottom: 12px;
     }
 
     .result-q {
       text-align: center;
-      font-size: 13px;
-      color: var(--ink-soft);
-      background: #FFF6EC;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--ice);
+      border: 2px solid #CBE0EA;
       border-radius: 12px;
-      padding: 6px 12px;
+      padding: 6px 14px;
       display: inline-block;
       margin: 0 auto 14px;
+    }
+
+    .result-char-card {
+      background: #FFFFFF;
+      border: 3px solid var(--border-dark);
+      border-radius: 24px;
+      padding: 18px 16px 20px;
+      box-shadow: 0 5px 0 rgba(47, 51, 55, 0.1);
+      position: relative;
+      margin-bottom: 16px;
     }
 
     .result-char-wrap {
@@ -313,70 +349,74 @@
       justify-content: center;
       align-items: center;
       position: relative;
-      margin: 8px 0 16px;
+      margin: 4px 0 10px;
     }
 
     .result-char {
-      font-family: "Noto Serif TC", serif;
+      font-family: "Zen Maru Gothic", sans-serif;
       font-size: 86px;
-      font-weight: 700;
+      font-weight: 900;
       line-height: 1;
       color: var(--ink);
     }
 
     .result-badge {
       position: absolute;
-      transform: translate(56px, 24px) rotate(-6deg);
-      background: var(--badge-red);
-      color: #FFFDFB;
-      border-radius: 10px;
-      padding: 4px 8px;
-      font-family: "Noto Serif TC", serif;
+      transform: translate(58px, 24px) rotate(-6deg);
+      background: var(--coral);
+      color: #FFFFFF;
+      border: 2.5px solid var(--border-dark);
+      border-radius: 12px;
+      padding: 4px 10px;
+      font-family: "Zen Maru Gothic", sans-serif;
       font-size: 14px;
-      font-weight: 700;
-      box-shadow: 0 4px 10px rgba(212, 106, 94, 0.25);
+      font-weight: 900;
     }
 
     .mirror-tag {
       text-align: center;
-      font-size: 11px;
-      color: #9A8474;
-      margin-bottom: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--coral);
+      margin-bottom: 12px;
       letter-spacing: 0.08em;
     }
 
     .result-quote {
-      font-family: "Noto Serif TC", serif;
-      font-size: 19px;
+      font-family: "M PLUS Rounded 1c", "Zen Maru Gothic", sans-serif;
+      font-size: 18px;
+      font-weight: 700;
       line-height: 1.75;
       text-align: center;
       color: var(--ink);
-      margin: 0 0 18px;
-      padding: 0 6px;
+      margin: 0;
+      padding: 0 4px;
     }
 
     .advice-box {
-      background: #FFF7EE;
-      border-radius: 16px;
+      background: var(--butter);
+      border-radius: 18px;
       padding: 14px 16px;
       text-align: center;
-      border: 1px solid #F0DFCF;
+      border: 2.5px solid var(--border-dark);
+      box-shadow: 0 4px 0 rgba(47, 51, 55, 0.08);
     }
 
     .advice-pill {
       display: inline-block;
-      font-size: 11.5px;
-      color: var(--peach-deep);
-      background: #FFECE6;
-      border: 1px solid #F5CFC6;
+      font-size: 12px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--mint-deep);
       border-radius: 999px;
-      padding: 2px 10px;
+      padding: 3px 12px;
       margin-bottom: 8px;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
     }
 
     .advice-text {
-      font-size: 14px;
+      font-size: 14.5px;
+      font-weight: 700;
       line-height: 1.65;
       color: var(--ink);
       margin: 0;
@@ -389,18 +429,19 @@
       justify-content: space-between;
       margin-top: 18px;
       padding: 10px 14px;
-      background: #FFFBF6;
-      border: 1px solid var(--line-soft);
+      background: var(--ice);
+      border: 2px solid var(--border-dark);
       border-radius: 14px;
       font-size: 13px;
-      color: var(--ink-soft);
+      font-weight: 700;
+      color: var(--ink);
     }
 
     .switch {
       position: relative;
       display: inline-block;
-      width: 44px;
-      height: 24px;
+      width: 46px;
+      height: 26px;
     }
 
     .switch input { opacity: 0; width: 0; height: 0; }
@@ -409,7 +450,8 @@
       position: absolute;
       cursor: pointer;
       inset: 0;
-      background-color: #E2D5C8;
+      background-color: #CBD4D8;
+      border: 2px solid var(--border-dark);
       transition: .2s;
       border-radius: 999px;
     }
@@ -417,17 +459,18 @@
     .slider:before {
       position: absolute;
       content: "";
-      height: 18px;
-      width: 18px;
+      height: 16px;
+      width: 16px;
       left: 3px;
       bottom: 3px;
       background-color: white;
+      border: 1.5px solid var(--border-dark);
       transition: .2s;
       border-radius: 50%;
     }
 
     input:checked + .slider {
-      background-color: var(--badge-red);
+      background-color: var(--mint);
     }
 
     input:checked + .slider:before {
@@ -440,7 +483,8 @@
     }
 
     .preview-label {
-      font-size: 11.5px;
+      font-size: 12px;
+      font-weight: 700;
       color: var(--ink-soft);
       margin-bottom: 8px;
     }
@@ -450,8 +494,8 @@
       max-width: 240px;
       height: auto;
       border-radius: 18px;
-      box-shadow: 0 10px 24px rgba(102, 74, 52, 0.14);
-      border: 1px solid var(--line-soft);
+      box-shadow: 0 8px 20px rgba(47, 51, 55, 0.16);
+      border: 2px solid var(--border-dark);
     }
 
     .action-stack {
@@ -466,11 +510,12 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%);
-      background: #4A3F35;
-      color: #FFFDFB;
+      background: var(--border-dark);
+      color: #FFFFFF;
       padding: 10px 18px;
       border-radius: 999px;
       font-size: 13px;
+      font-weight: 700;
       z-index: 60;
       opacity: 0;
       pointer-events: none;
@@ -483,8 +528,9 @@
 
     .footer-note {
       text-align: center;
-      font-size: 11.5px;
-      color: #A18F80;
+      font-size: 12px;
+      font-weight: 700;
+      color: #46503D;
       margin-top: 18px;
     }
   </style>
@@ -495,617 +541,3 @@
       <div class="logo-pill"><span class="logo-dot"></span>每日一字・溫柔鏡照</div>
       <h1>問。字</h1>
       <p class="subtitle">寫下此刻的念頭，或只給自己一個字</p>
-    </header>
-
-    <!-- 輸入頁 -->
-    <main id="inputView" class="card">
-      <div class="card-inner-frame">
-        <div class="field-label">
-          <span>心裡正在想的事</span>
-          <span class="opt">選填</span>
-        </div>
-        <input id="questionInput" type="text" maxlength="24" placeholder="例：吃蘋果還是柿子、最近有點累…" />
-
-        <div class="field-label" style="margin-top: 18px;">
-          <span>直覺想到的字</span>
-          <span class="opt">1 個中文字</span>
-        </div>
-        <div class="char-box-wrap">
-          <input id="charInput" type="text" maxlength="1" placeholder="甜" />
-          <div class="char-hint">
-            不用想太多，第一個浮上來的字最貼近當下。<br />
-            同一天問同一個字，會得到同一張小籤。
-          </div>
-        </div>
-
-        <div class="chips" id="presetChips">
-          <button type="button" class="chip">甜</button>
-          <button type="button" class="chip">暖</button>
-          <button type="button" class="chip">安</button>
-          <button type="button" class="chip">等</button>
-          <button type="button" class="chip">慢</button>
-          <button type="button" class="chip">放</button>
-          <button type="button" class="chip">順</button>
-          <button type="button" class="chip">光</button>
-        </div>
-
-        <button id="askBtn" type="button" class="btn-primary">落筆・問字</button>
-      </div>
-    </main>
-
-    <!-- 結果頁 -->
-    <section id="resultView" class="card hidden">
-      <div class="card-inner-frame">
-        <div class="result-meta" id="resultDate"></div>
-        <div style="text-align:center;">
-          <div class="result-q hidden" id="resultQuestion"></div>
-        </div>
-
-        <div class="result-char-wrap">
-          <div class="result-char" id="resultChar">甜</div>
-          <div class="result-badge">問</div>
-        </div>
-
-        <div class="mirror-tag" id="mirrorTag"></div>
-        <p class="result-quote" id="resultQuote"></p>
-
-        <div class="advice-box">
-          <div class="advice-pill">今天試著</div>
-          <p class="advice-text" id="resultAdvice"></p>
-        </div>
-
-        <!-- 隱私切換 -->
-        <div class="privacy-bar">
-          <span>分享圖卡中顯示問題</span>
-          <label class="switch">
-            <input type="checkbox" id="showQuestionToggle" />
-            <span class="slider"></span>
-          </label>
-        </div>
-
-        <div class="preview-wrap">
-          <div class="preview-label">IG 限時動態預覽（1080 × 1920）</div>
-          <canvas id="storyCanvas" width="1080" height="1920"></canvas>
-        </div>
-
-        <div class="action-stack">
-          <button id="downloadBtn" type="button" class="btn-primary" style="margin-top:4px;">存成限動圖卡（PNG）</button>
-          <button id="copyBtn" type="button" class="btn-secondary">複製限動短文</button>
-          <button id="resetBtn" type="button" class="btn-secondary">再問一個字</button>
-        </div>
-      </div>
-    </section>
-
-    <div class="footer-note">問。字 — 留白與溫柔的日常小籤</div>
-  </div>
-
-  <!-- 過場動畫 -->
-  <div id="overlay" class="overlay hidden">
-    <div class="stamp-anim" id="stampChar">問</div>
-    <div class="overlay-text">靜一下，接住這個字…</div>
-  </div>
-
-  <div id="toast" class="toast">已複製短文</div>
-
-  <script>
-    // ====== 日期與雜湊工具 ======
-    function getTodayStr() {
-      const d = new Date();
-      const y = d.getFullYear();
-      const m = String(d.getMonth() + 1).padStart(2, '0');
-      const day = String(d.getDate()).padStart(2, '0');
-      return `${y}.${m}.${day}`;
-    }
-
-    function getDateNum() {
-      const d = new Date();
-      return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
-    }
-
-    function hashStr(str) {
-      let h = 2166136261;
-      for (let i = 0; i < str.length; i++) {
-        h ^= str.charCodeAt(i);
-        h = Math.imul(h, 16777619);
-      }
-      return Math.abs(h);
-    }
-
-    // ====== 1. 感官與問題類型偵測（優先判別感官） ======
-    const SENSORY_WORDS = /吃|喝|甜|酸|苦|辣|鹹|香|味|果|蘋果|柿子|茶|咖啡|飯|麵|甜點|水果|口感|脆|軟|冰|熱|溫|聞|聽|看|睡|冷|暖/;
-    const CHOICE_WORDS = /還是|或者|或|選哪|哪個|要不要|該不該/;
-    const WORK_WORDS = /工作|主管|同事|轉職|離職|案子|薪水|錢|加班|面試/;
-    const REL_WORDS = /他|她|對象|喜歡|愛|朋友|家人|溝通|吵架|分手|關係/;
-
-    function detectScene(question, ch) {
-      const q = question.trim();
-      const isSensory = SENSORY_WORDS.test(q) || SENSORY_WORDS.test(ch);
-      const isChoice = CHOICE_WORDS.test(q);
-      if (isSensory && isChoice) return 'sensory_choice';
-      if (isSensory) return 'sensory';
-      if (WORK_WORDS.test(q)) return 'work';
-      if (REL_WORDS.test(q)) return 'relation';
-      if (isChoice) return 'choice';
-      return 'general';
-    }
-
-    // ====== 2. 字義與專屬錨點（純心理投射、無反問） ======
-    const CHAR_ANCHORS = {
-      '甜': {
-        tag: '味覺鏡照 · 留香',
-        sensory_choice: [
-          ['{c}味最怕太急，先選那個你一想到就不會膩的。', '咬下第一口後停三秒，記住當下的味道就好。'],
-          ['「{c}」在這裡不是比較高下，而是身體知道此刻想被哪種溫柔接住。', '先拿眼緣最順的那一個，吃完不急著替它打分數。'],
-          ['真正耐吃的「{c}」，往往不是最濃的那一口，而是留得住的餘韻。', '慢一點嚼完第一口，留意嘴裡最後留下來的感覺。']
-        ],
-        general: [
-          ['你其實一直記得那份剛剛好的「{c}」，只是偶爾忘了留一點給自己。', '今天替自己留一杯溫的或一小口喜歡的點心。'],
-          ['有些「{c}」不用急著分給別人，先停在自己心裡就夠暖了。', '安靜地享受五分鐘不滑手機的小點心時間。']
-        ]
-      },
-      '暖': {
-        tag: '觸覺鏡照 · 餘溫',
-        general: [
-          ['你靠著的不是大太陽，而是那些不起眼卻一直都在的小「{c}」。', '把雙手貼在溫熱的杯壁上十秒，感覺一下溫度。']
-        ]
-      },
-      '安': {
-        tag: '心境鏡照 · 落點',
-        general: [
-          ['心裡的「{c}」不在外面的答案裡，而在你停止催促自己的那一刻。', '把肩膀放下來一次，吐氣比吸氣再慢兩拍。']
-        ]
-      },
-      '等': {
-        tag: '節奏鏡照 · 留白',
-        general: [
-          ['「{c}」不是原地踏步，只是有些事情需要一點時間自己長出形狀。', '把這件事先擱在旁邊一小時，去喝一口水。']
-        ]
-      },
-      '慢': {
-        tag: '節奏鏡照 · 呼吸',
-        general: [
-          ['你走得並不晚，只是世界太吵，讓人誤以為「{c}」是一種落後。', '今天刻意放慢走路的速度五分鐘。']
-        ]
-      },
-      '放': {
-        tag: '邊界鏡照 · 鬆手',
-        general: [
-          ['握太緊的時候連呼吸都會累，「{c}」開一點，手心才會有空氣。', '把桌上用不到的兩樣小東西移開，留出一小塊空位。']
-        ]
-      },
-      '順': {
-        tag: '流動鏡照 · 歸位',
-        general: [
-          ['所謂的「{c}」，常常只是不再跟今天的自己硬碰硬。', '先完成眼下最不費力的一件小事就好。']
-        ]
-      },
-      '光': {
-        tag: '視覺鏡照 · 微亮',
-        general: [
-          ['不用一次照亮整條路，腳邊這一小格「{c}」就足夠往前一步。', '抬頭看一眼窗外或室內的光線，停三秒鐘。']
-        ]
-      }
-    };
-
-    // ====== 3. 分情境純心理投射詞庫（去罐頭、去反問） ======
-    const SCENE_POOLS = {
-      sensory_choice: {
-        label: '感官抉擇 · 鏡照',
-        quotes: [
-          '此刻浮出來的「{c}」，其實是身體先一步替你挑好了舒服的方向。',
-          '「{c}」不是標準答案，而是你當下最願意停留的那種口感與節奏。',
-          '二選一裡藏著你的偏好，順著「{c}」走的那邊，通常更貼近今天的你。',
-          '不需要替兩個選項分高下，心裡對「{c}」的第一反應已經說明了一切。'
-        ],
-        advices: [
-          '選下之後就不再回頭比較，專心感受第一口的味道。',
-          '咬下或喝下第一口時停頓三秒，把當下的感覺記在心裡。',
-          '今天讓味覺做一次主，不用太用力分析值不值得。'
-        ]
-      },
-      sensory: {
-        label: '日常感官 · 鏡照',
-        quotes: [
-          '你正用「{c}」來確認自己此刻的狀態，身體比念頭更早感覺到飽足與疲憊。',
-          '有些安撫不用講大道理，一口剛好的溫度與「{c}」，就足夠接住今天。',
-          '把注意力收回「{c}」上，喧鬧的念頭就會自然退後半步。'
-        ],
-        advices: [
-          '慢慢完成眼前這一口或這一刻，暫時把手機反扣在桌上。',
-          '感覺一下嘴裡、手上或呼吸裡的溫度，停五秒鐘。'
-        ]
-      },
-      choice: {
-        label: '去留取捨 · 鏡照',
-        quotes: [
-          '「{c}」映出的不是哪條路一定更好，而是你心裡早就傾向輕一點的那一邊。',
-          '卡在選擇裡的時候，其實你已經知道答案，只是還在等自己安心。',
-          '把「{c}」放在兩個選項旁邊看，比較不緊繃的那個通常更適合現在。'
-        ],
-        advices: [
-          '今天只先決定下一步就好，不用一次想完後面十步。',
-          '把兩個選項寫在紙上，圈出看了會稍微鬆一口氣的那一個。'
-        ]
-      },
-      work: {
-        label: '節奏與力氣 · 鏡照',
-        quotes: [
-          '你把太多力氣放在撐住「{c}」，卻忘了自己本來就不需要每分鐘都滿分。',
-          '眼前的「{c}」像一個提醒：事情可以慢慢推，心不用一直繃在最高點。',
-          '這件事的重量不全屬於你，留一點空間給「{c}」自然發酵。'
-        ],
-        advices: [
-          '離開螢幕或座位三分鐘，讓眼睛看遠一點的地方。',
-          '把今天的待辦劃掉一件其實沒那麼急的事。'
-        ]
-      },
-      relation: {
-        label: '關係距離 · 鏡照',
-        quotes: [
-          '在「{c}」裡面，你其實很在意彼此有沒有被好好聽見，而不只是誰對誰錯。',
-          '靠近與留白一樣重要，這個「{c}」提醒你先照顧好自己的界線。',
-          '不必急著把每個結都在今天解開，給關係一點能呼吸的「{c}」。'
-        ],
-        advices: [
-          '訊息不用急著秒回，先讓自己的心情落地再打字。',
-          '先用一個溫和的念頭謝謝今天已經很努力的自己。'
-        ]
-      },
-      general: {
-        label: '靜態鏡照 · 當下',
-        quotes: [
-          '你選的「{c}」，像一面安靜的鏡子，把此刻最不想說出口的那一點點感受照了出來。',
-          '所有焦急底下其實都有一份溫柔，今天的「{c}」只是幫它留一個位置。',
-          '事情還沒完全明朗之前，先允許自己停在「{c}」裡安靜待一會兒。',
-          '你沒有停滯，只是正在這個「{c}」裡替接下來的日子慢慢換氣。'
-        ],
-        advices: [
-          '去倒一杯溫水慢慢喝完，感受一下喉嚨與胸口的平靜。',
-          '找一個安靜的角落坐五分鐘，什麼決定都先留到明天。',
-          '在睡前寫下今天一件讓你稍微覺得舒服的小事。'
-        ]
-      }
-    };
-
-    // ====== 4. 生成邏輯 + 30天防撞期 ======
-    const HISTORY_KEY = 'wenzi_history_v2';
-
-    function pickWithDedup(list, seed, salt) {
-      let history = [];
-      try {
-        history = JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]');
-      } catch (e) {}
-
-      for (let offset = 0; offset < list.length; offset++) {
-        const idx = (seed + offset) % list.length;
-        const key = `${salt}_${idx}`;
-        if (!history.includes(key) || offset === list.length - 1) {
-          history.push(key);
-          if (history.length > 30) history = history.slice(-30);
-          try {
-            localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
-          } catch (e) {}
-          return list[idx];
-        }
-      }
-      return list[0];
-    }
-
-    function generateCard(question, ch) {
-      const scene = detectScene(question, ch);
-      const dateStr = getTodayStr();
-      const seedBase = hashStr(`${getDateNum()}_${ch}_${question.trim()}`);
-
-      const anchor = CHAR_ANCHORS[ch];
-      if (anchor) {
-        const list = anchor[scene] || anchor.general;
-        const pair = pickWithDedup(list, seedBase, `a_${ch}_${scene}`);
-        return {
-          dateStr,
-          question: question.trim(),
-          ch,
-          tag: anchor.tag,
-          quote: pair[0].replaceAll('{c}', ch),
-          advice: pair[1].replaceAll('{c}', ch)
-        };
-      }
-
-      const pool = SCENE_POOLS[scene] || SCENE_POOLS.general;
-      const quote = pickWithDedup(pool.quotes, seedBase, `q_${scene}`).replaceAll('{c}', ch);
-      const advice = pickWithDedup(pool.advices, seedBase + 131, `d_${scene}`).replaceAll('{c}', ch);
-
-      return {
-        dateStr,
-        question: question.trim(),
-        ch,
-        tag: pool.label,
-        quote,
-        advice
-      };
-    }
-
-    // ====== 5. 繪製 1080×1920 日式繪本風 IG 限動圖卡 ======
-    function roundRect(ctx, x, y, w, h, r) {
-      ctx.beginPath();
-      ctx.moveTo(x + r, y);
-      ctx.lineTo(x + w - r, y);
-      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
-      ctx.lineTo(x + w, y + h - r);
-      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
-      ctx.lineTo(x + r, y + h);
-      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
-      ctx.lineTo(x, y + r);
-      ctx.quadraticCurveTo(x, y, x + r, y);
-      ctx.closePath();
-    }
-
-    function wrapText(ctx, text, maxWidth) {
-      const chars = Array.from(text);
-      const lines = [];
-      let line = '';
-      for (const c of chars) {
-        const test = line + c;
-        if (ctx.measureText(test).width > maxWidth && line.length > 0) {
-          lines.push(line);
-          line = c;
-        } else {
-          line = test;
-        }
-      }
-      if (line) lines.push(line);
-      return lines;
-    }
-
-    function drawStoryCanvas(data, showQuestion) {
-      const canvas = document.getElementById('storyCanvas');
-      const ctx = canvas.getContext('2d');
-      const W = 1080, H = 1920;
-
-      // 奶油底色
-      ctx.fillStyle = '#FFF9F2';
-      ctx.fillRect(0, 0, W, H);
-
-      // 柔和小圓點紙紋
-      ctx.fillStyle = 'rgba(232, 197, 142, 0.22)';
-      for (let x = 40; x < W; x += 68) {
-        for (let y = 40; y < H; y += 68) {
-          ctx.beginPath();
-          ctx.arc(x + ((y / 68) % 2) * 34, y, 3, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-
-      // 外層繪本卡片框
-      ctx.fillStyle = '#FFFDFA';
-      roundRect(ctx, 84, 110, W - 168, H - 220, 64);
-      ctx.fill();
-      ctx.lineWidth = 4;
-      ctx.strokeStyle = '#EBDCCF';
-      ctx.stroke();
-
-      // 內層手繪虛線框
-      ctx.save();
-      ctx.setLineDash([14, 12]);
-      ctx.lineWidth = 3;
-      ctx.strokeStyle = '#E6D2C2';
-      roundRect(ctx, 122, 148, W - 244, H - 296, 48);
-      ctx.stroke();
-      ctx.restore();
-
-      // 頂部膠囊日期
-      const metaText = `${data.dateStr} · 問。字`;
-      ctx.font = '500 32px "Zen Maru Gothic", sans-serif';
-      const metaW = ctx.measureText(metaText).width + 72;
-      ctx.fillStyle = '#FFF3E6';
-      roundRect(ctx, (W - metaW) / 2, 236, metaW, 68, 34);
-      ctx.fill();
-      ctx.fillStyle = '#7E6E61';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(metaText, W / 2, 270);
-
-      // 隱私開關：問題區塊
-      let centerOffset = 0;
-      if (showQuestion && data.question) {
-        const qText = `問：${data.question}`;
-        ctx.font = '400 36px "Zen Maru Gothic", sans-serif';
-        const qW = Math.min(ctx.measureText(qText).width + 68, W - 300);
-        ctx.fillStyle = '#FFF6EC';
-        roundRect(ctx, (W - qW) / 2, 356, qW, 74, 24);
-        ctx.fill();
-        ctx.fillStyle = '#7E6E61';
-        ctx.fillText(qText, W / 2, 394);
-      } else {
-        centerOffset = 40;
-      }
-
-      // 中央大字
-      const charY = 670 - centerOffset;
-      ctx.fillStyle = '#4A3F35';
-      ctx.font = '700 280px "Noto Serif TC", serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(data.ch, W / 2, charY);
-
-      // 繪本圓角小布章
-      ctx.save();
-      ctx.translate(W / 2 + 166, charY + 86);
-      ctx.rotate(-0.1);
-      ctx.fillStyle = '#D46A5E';
-      roundRect(ctx, -40, -40, 80, 80, 20);
-      ctx.fill();
-      ctx.fillStyle = '#FFFDFB';
-      ctx.font = '700 40px "Noto Serif TC", serif';
-      ctx.fillText('問', 0, 3);
-      ctx.restore();
-
-      // 鏡照小標籤
-      ctx.fillStyle = '#9A8474';
-      ctx.font = '400 28px "Zen Maru Gothic", sans-serif';
-      ctx.fillText(data.tag, W / 2, charY + 210);
-
-      // 核心句子
-      ctx.fillStyle = '#4A3F35';
-      ctx.font = '600 48px "Noto Serif TC", serif';
-      const qLines = wrapText(ctx, data.quote, W - 320);
-      const qStartY = 1010 - centerOffset;
-      qLines.forEach((line, i) => {
-        ctx.fillText(line, W / 2, qStartY + i * 78);
-      });
-
-      // 分隔小圓點
-      ctx.fillStyle = '#F2B5A7';
-      [-28, 0, 28].forEach((dx) => {
-        ctx.beginPath();
-        ctx.arc(W / 2 + dx, 1270, 5, 0, Math.PI * 2);
-        ctx.fill();
-      });
-
-      // 今天試著盒子
-      ctx.fillStyle = '#FFF7EE';
-      roundRect(ctx, 182, 1340, W - 364, 240, 36);
-      ctx.fill();
-      ctx.lineWidth = 2;
-      ctx.strokeStyle = '#F0DFCF';
-      ctx.stroke();
-
-      // 膠囊標籤
-      ctx.fillStyle = '#FFECE6';
-      roundRect(ctx, W / 2 - 94, 1314, 188, 52, 26);
-      ctx.fill();
-      ctx.strokeStyle = '#F5CFC6';
-      ctx.stroke();
-      ctx.fillStyle = '#D97E6A';
-      ctx.font = '700 28px "Zen Maru Gothic", sans-serif';
-      ctx.fillText('今天試著', W / 2, 1341);
-
-      // 建議文字
-      ctx.fillStyle = '#4A3F35';
-      ctx.font = '400 38px "Zen Maru Gothic", sans-serif';
-      const aLines = wrapText(ctx, data.advice, W - 440);
-      const aStartY = aLines.length > 1 ? 1442 : 1468;
-      aLines.forEach((line, i) => {
-        ctx.fillText(line, W / 2, aStartY + i * 62);
-      });
-
-      // 底部角標
-      ctx.fillStyle = '#4A3F35';
-      ctx.font = '700 34px "Noto Serif TC", serif';
-      ctx.fillText('問。字', W / 2, 1690);
-      ctx.fillStyle = '#A18F80';
-      ctx.font = '400 26px "Zen Maru Gothic", sans-serif';
-      ctx.fillText('每天給自己一個字', W / 2, 1738);
-    }
-
-    // ====== 6. 介面事件綁定 ======
-    const inputView = document.getElementById('inputView');
-    const resultView = document.getElementById('resultView');
-    const questionInput = document.getElementById('questionInput');
-    const charInput = document.getElementById('charInput');
-    const overlay = document.getElementById('overlay');
-    const stampChar = document.getElementById('stampChar');
-    const showQuestionToggle = document.getElementById('showQuestionToggle');
-    const toast = document.getElementById('toast');
-
-    let currentData = null;
-
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2200);
-    }
-
-    document.getElementById('presetChips').addEventListener('click', (e) => {
-      if (e.target.classList.contains('chip')) {
-        charInput.value = e.target.textContent.trim();
-      }
-    });
-
-    charInput.addEventListener('input', () => {
-      const val = Array.from(charInput.value.trim())[0] || '';
-      charInput.value = val;
-    });
-
-    document.getElementById('askBtn').addEventListener('click', () => {
-      const ch = Array.from(charInput.value.trim())[0];
-      if (!ch) {
-        charInput.focus();
-        showToast('先寫下或點選一個字吧');
-        return;
-      }
-
-      const q = questionInput.value.trim();
-      currentData = generateCard(q, ch);
-
-      // 顯示落筆動畫
-      stampChar.textContent = ch;
-      overlay.classList.remove('hidden');
-
-      setTimeout(() => {
-        overlay.classList.add('hidden');
-        document.getElementById('resultDate').textContent = `${currentData.dateStr} · 問。字`;
-        document.getElementById('resultChar').textContent = currentData.ch;
-        document.getElementById('mirrorTag').textContent = currentData.tag;
-        document.getElementById('resultQuote').textContent = currentData.quote;
-        document.getElementById('resultAdvice').textContent = currentData.advice;
-
-        const rq = document.getElementById('resultQuestion');
-        if (currentData.question) {
-          rq.textContent = `問：${currentData.question}`;
-          rq.classList.remove('hidden');
-        } else {
-          rq.classList.add('hidden');
-        }
-
-        showQuestionToggle.checked = false; // 預設隱藏問題保護隱私
-        drawStoryCanvas(currentData, false);
-
-        inputView.classList.add('hidden');
-        resultView.classList.remove('hidden');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }, 820);
-    });
-
-    showQuestionToggle.addEventListener('change', () => {
-      if (currentData) {
-        drawStoryCanvas(currentData, showQuestionToggle.checked);
-      }
-    });
-
-    document.getElementById('downloadBtn').addEventListener('click', () => {
-      const canvas = document.getElementById('storyCanvas');
-      const link = document.createElement('a');
-      link.download = `問字_${currentData.dateStr.replaceAll('.', '')}_${currentData.ch}.png`;
-      link.href = canvas.toDataURL('image/png');
-      link.click();
-      showToast('已存成圖卡，打開 IG 限動即可貼上');
-    });
-
-    document.getElementById('copyBtn').addEventListener('click', async () => {
-      if (!currentData) return;
-      const includeQ = showQuestionToggle.checked && currentData.question;
-      const lines = [
-        `${currentData.dateStr} · 問。字`,
-        includeQ ? `問：${currentData.question}` : null,
-        `字：${currentData.ch}`,
-        '',
-        currentData.quote,
-        `今天試著：${currentData.advice}`
-      ].filter((v) => v !== null);
-
-      try {
-        await navigator.clipboard.writeText(lines.join('\n'));
-        showToast('已複製限動短文');
-      } catch (e) {
-        showToast('複製失敗，請長按文字複製');
-      }
-    });
-
-    document.getElementById('resetBtn').addEventListener('click', () => {
-      resultView.classList.add('hidden');
-      inputView.classList.remove('hidden');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  </script>
-</body>
-</html>
